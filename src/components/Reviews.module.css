@@ -1,0 +1,187 @@
+.reviewsSection {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.reviewsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.sectionTitle {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    color: var(--foreground);
+}
+
+.ratingOverview {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--secondary);
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.averageRating {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.ratingDetails {
+    flex: 1;
+}
+
+.stars {
+    display: flex;
+    gap: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.star {
+    color: #fbbf24;
+    font-size: 1.5rem;
+}
+
+.starEmpty {
+    color: #d1d5db;
+}
+
+.reviewCount {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.reviewForm {
+    padding: 1.5rem;
+    background: var(--secondary);
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.formTitle {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.ratingInput {
+    margin-bottom: 1rem;
+}
+
+.ratingLabel {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.starButtons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.starButton {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s;
+}
+
+.starButton:hover {
+    transform: scale(1.1);
+}
+
+.textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submitButton {
+    margin-top: 1rem;
+}
+
+.reviewsList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.reviewCard {
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.reviewHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.reviewerInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.reviewerAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+.reviewerDetails {
+    flex: 1;
+}
+
+.reviewerName {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.reviewDate {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.reviewStars {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.reviewText {
+    color: var(--foreground);
+    line-height: 1.6;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 3rem;
+    color: var(--muted);
+}
+
+.emptyStateText {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}

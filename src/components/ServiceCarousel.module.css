@@ -1,0 +1,87 @@
+.carouselContainer {
+    width: 100%;
+    overflow: hidden;
+    padding: 4rem 0;
+    background: var(--background);
+    position: relative;
+}
+
+.carouselTrack {
+    display: flex;
+    gap: 4rem;
+    width: max-content;
+    animation: scroll 60s linear infinite;
+}
+
+.carouselTrack:hover {
+    animation-play-state: paused;
+}
+
+.serviceItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-width: 120px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    color: var(--muted);
+}
+
+.serviceItem:hover {
+    transform: translateY(-5px);
+    color: var(--accent);
+}
+
+.iconContainer {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.serviceItem:hover .iconContainer {
+    background: var(--accent);
+    color: white;
+}
+
+.serviceName {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: center;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.gradientOverlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 150px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.leftOverlay {
+    left: 0;
+    background: linear-gradient(to right, var(--background), transparent);
+}
+
+.rightOverlay {
+    right: 0;
+    background: linear-gradient(to left, var(--background), transparent);
+}

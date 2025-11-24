@@ -5,10 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "prepare": "npm run build",
     "start": "next start",
+    "firebase": "firebase deploy --only hosting",
     "lint": "eslint"
   },
   "dependencies": {
+    "firebase": "^12.6.0",
+    "jspdf": "^3.0.4",
     "next": "16.0.3",
     "react": "19.2.0",
     "react-dom": "19.2.0"

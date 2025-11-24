@@ -1,0 +1,133 @@
+.container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    height: calc(100vh - 100px);
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.messageList {
+    border-right: 1px solid var(--border);
+    overflow-y: auto;
+    background: #F8F9FA;
+}
+
+.title {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 1.5rem;
+    font-family: var(--font-serif);
+}
+
+.messageItem {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.messageItem:hover {
+    background: white;
+}
+
+.messageItem.selected {
+    background: white;
+    border-left: 4px solid var(--accent);
+}
+
+.messageHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.senderName {
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.messageDate {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.messageSubject {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+.messagePreview {
+    font-size: 0.9rem;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.messageDetail {
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+.detailHeader {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.detailHeader h2 {
+    font-family: var(--font-serif);
+    margin-bottom: 1rem;
+}
+
+.senderInfo p {
+    margin-bottom: 0.25rem;
+    color: var(--muted);
+}
+
+.bookingDetails {
+    background: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.bookingDetails h3 {
+    color: #166534;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.bookingDetails p {
+    margin-bottom: 0.5rem;
+    color: #15803D;
+}
+
+.messageBody h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.messageBody p {
+    line-height: 1.6;
+    color: var(--foreground);
+    white-space: pre-wrap;
+}
+
+.actions {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+}
+
+.emptyState,
+.emptyDetail {
+    padding: 3rem;
+    text-align: center;
+    color: var(--muted);
+}

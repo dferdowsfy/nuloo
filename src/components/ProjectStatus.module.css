@@ -1,0 +1,221 @@
+.projectStatus {
+    margin-bottom: 5rem;
+}
+
+.sectionTitle {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+    color: var(--foreground);
+}
+
+.clientProjectsGrid {
+    display: grid;
+    gap: 2rem;
+}
+
+.clientProject {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+.projectHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.projectInfo h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.clientName {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.statusBadge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.statusBadge.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.statusBadge.inProgress {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.statusBadge.completed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.documentsSection {
+    margin-bottom: 2rem;
+}
+
+.documentsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.documentCard {
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.documentIcon {
+    font-size: 2rem;
+}
+
+.documentName {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.documentDate {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.downloadBtn {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    font-size: 0.85rem;
+}
+
+.photosSection {
+    margin-bottom: 2rem;
+}
+
+.photosGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.photoCard {
+    aspect-ratio: 1;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--secondary);
+}
+
+.photoImage {
+    object-fit: cover;
+}
+
+.uploadForm {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background: var(--secondary);
+    border-radius: 8px;
+}
+
+.formGroup {
+    margin-bottom: 1rem;
+}
+
+.label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.fileInput {
+    padding: 0.5rem;
+}
+
+.uploadBtn {
+    margin-top: 1rem;
+}
+
+.invoiceSection {
+    margin-top: 2rem;
+    padding: 2rem;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.invoiceHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.invoiceTitle {
+    font-size: 1.5rem;
+    color: var(--foreground);
+}
+
+.invoiceTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+}
+
+.invoiceTable th {
+    text-align: left;
+    padding: 0.75rem;
+    border-bottom: 2px solid var(--border);
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.invoiceTable td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.invoiceTotal {
+    text-align: right;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-top: 1rem;
+}
+
+.invoiceActions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.addItemBtn {
+    margin-top: 1rem;
+}
