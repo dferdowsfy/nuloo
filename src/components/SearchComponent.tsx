@@ -27,12 +27,35 @@ export default function SearchComponent() {
                 aria-label="Select service"
             >
                 <option value="">All Services</option>
+                <option value="GC">GC</option>
                 <option value="Plumbing">Plumbing</option>
-                <option value="Electrical">Electrical</option>
-                <option value="Landscaping">Landscaping</option>
-                <option value="Kitchens">Kitchens</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Staging">Staging</option>
+                <option value="Well">Well</option>
+                <option value="Septic">Septic</option>
+                <option value="Roofer">Roofer</option>
+                <option value="Electric">Electric</option>
+                <option value="Radon Test / Remediation">Radon Test / Remediation</option>
+                <option value="Termite">Termite</option>
+                <option value="Concrete">Concrete</option>
+                <option value="Landscapers">Landscapers</option>
+                <option value="Siding">Siding</option>
+                <option value="Stone">Stone</option>
+                <option value="Hardscape">Hardscape</option>
+                <option value="Decks / Patios">Decks / Patios</option>
                 <option value="Bathrooms">Bathrooms</option>
-                <option value="General Contractor">General Contractor</option>
+                <option value="Kitchens">Kitchens</option>
+                <option value="Floors">Floors</option>
+                <option value="Paint">Paint</option>
+                <option value="Windows">Windows</option>
+                <option value="Powerwashing">Powerwashing</option>
+                <option value="Gutters">Gutters</option>
+                <option value="HVAC">HVAC</option>
+                <option value="Hot Water Heater">Hot Water Heater</option>
+                <option value="Foundation">Foundation</option>
+                <option value="Moving Companies">Moving Companies</option>
+                <option value="Junk Removal">Junk Removal</option>
+                <option value="Photography">Photography</option>
             </select>
             {/* Input wrapper to position the magnify icon */}
             <div className={styles.inputWrapper}>

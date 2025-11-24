@@ -47,7 +47,11 @@ export default function Login() {
         setError("");
 
         try {
-            await sendPasswordResetEmail(auth, resetEmail);
+            const actionCodeSettings = {
+                url: `${window.location.origin}/login`, // Redirect to login after reset (handled by default handler if not custom)
+                handleCodeInApp: false,
+            };
+            await sendPasswordResetEmail(auth, resetEmail, actionCodeSettings);
             setResetMessage("Password reset email sent! Check your inbox.");
             setLoading(false);
         } catch (err: any) {
